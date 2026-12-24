@@ -1,4 +1,4 @@
-# Pathnex EKS with GitHub Actions
+# EKS with GitHub Actions
 
 This lab runs the Python API, Prometheus and Grafana on EKS in ap-south-1. AWS charges apply. Terraform uses the default VPC, a Spot node group and the cluster name `pathnex-github-staging`.
 
@@ -60,5 +60,5 @@ terraform fmt -check
 helm lint deploy/pathnex
 ```
 =======
-# eks-github-actions
+
 
